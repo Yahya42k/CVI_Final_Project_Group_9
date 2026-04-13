@@ -20,6 +20,14 @@ python -c "import tensorflow as tf; print(tf.__version__)"
 python -c "import eventlet, socketio, flask, numpy, pandas, cv2; print('ok')"
 ```
 
+### Data
+Download data from the below link  
+Create a folder named data in the root of the project  
+Place IMG and .csv file inside the folder.  
+```bash
+https://drive.google.com/drive/folders/1M-XAePDSHGue4DJXPmZbhqAzH4tGh1Fn?usp=sharing
+```
+
 ### Folder structure
 
 ```bash
@@ -41,3 +49,13 @@ Final_Project/
 ├── package_list.txt
 └── README.md
 ```
+
+
+### Pipeline Execution order.
+In order to run the pipeline please make sure to activate the conda environment.  
+Run the scripts in the below order.  
+1. Run prepare_dataset.py 
+2. Run balance_dataset.py 
+3. Run split_dataset.py 
+4. Run train.py 
+
