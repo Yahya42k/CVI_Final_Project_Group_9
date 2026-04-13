@@ -20,6 +20,17 @@ python -c "import tensorflow as tf; print(tf.__version__)"
 python -c "import eventlet, socketio, flask, numpy, pandas, cv2; print('ok')"
 ```
 
+### Data collection and Simulator setup.
+
+Use the udacity Self driving car simulator. 
+```bash
+https://github.com/udacity/self-driving-car-sim
+```
+Download the zip Version 1, 12/09/16 for desired target platform.  
+For this repo windows64 version. 
+Run the .exe for data collection in Training mode.  
+
+
 ### Data
 Download data from the below link  
 Create a folder named data in the root of the project  
